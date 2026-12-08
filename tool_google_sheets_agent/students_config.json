@@ -1,0 +1,179 @@
+{
+  "folder_id": "1_l1Q64Mg3t1ytNXiFbm0Xanqw4IvJYsZ",
+  "folder_url": "https://drive.google.com/drive/folders/1_l1Q64Mg3t1ytNXiFbm0Xanqw4IvJYsZ",
+  "fallback_spreadsheet": {
+    "name": "Checking Note Tổng Hợp",
+    "spreadsheet_id": "12MiBw_RMGL4pF8gYl4vGidQTrLcVuB1aOxOA2M57Sb8",
+    "url": "https://docs.google.com/spreadsheets/d/12MiBw_RMGL4pF8gYl4vGidQTrLcVuB1aOxOA2M57Sb8/edit",
+    "purpose": "Ghi thông tin các học sinh không có trong danh sách 32 học sinh chính thức"
+  },
+  "extra_spreadsheets": [
+    {
+      "name": "Checking Note",
+      "spreadsheet_id": "1iXu7Nppq-in9n58roQNee7K_WKB_L9I8N26DaRMZBlM",
+      "url": "https://docs.google.com/spreadsheets/d/1iXu7Nppq-in9n58roQNee7K_WKB_L9I8N26DaRMZBlM/edit"
+    }
+  ],
+  "students": [
+    {
+      "index": 1,
+      "name": "Trần Diệu Huyền",
+      "spreadsheet_id": "1AIQd_DKwYeA72y5KZIzXSJIDZCiY8AiaJa6W7-t_cQY"
+    },
+    {
+      "index": 2,
+      "name": "Bùi Nguyễn Bảo Sang",
+      "spreadsheet_id": "1_eSL_LklqtwuS-_jHPH00H33cLs1Q_mxUEcYrdNinKk"
+    },
+    {
+      "index": 3,
+      "name": "Nguyễn Thái Tuân",
+      "spreadsheet_id": "1dqF1_HgVn9WaDdAcFh3dPEust_KbPLD5ExooRhTVj2k"
+    },
+    {
+      "index": 4,
+      "name": "Nguyễn Bảo Ngọc",
+      "spreadsheet_id": "19HXGWX7fdSFLjmQqXRHLYSsd3iyJUBZh69kN7MTTqPw"
+    },
+    {
+      "index": 5,
+      "name": "Nguyễn Thị Ánh Tuyết",
+      "spreadsheet_id": "1um5UmBYNvn8c1UeGlgn2InKcgMqUFn73sQ7CZwgtMa4"
+    },
+    {
+      "index": 6,
+      "name": "Nguyễn Thị Hải Băng",
+      "spreadsheet_id": "1r7B9cBgdVch6jkOiC7u-PyDSPrVio8KTlACkbdtCJEk"
+    },
+    {
+      "index": 7,
+      "name": "Nguyễn Đức Minh",
+      "spreadsheet_id": "1taCmdDuIhQcxpbw4baTOaem9_SunoE0c_P6pVxCwz_0"
+    },
+    {
+      "index": 8,
+      "name": "Hà Anh Khoa",
+      "spreadsheet_id": "1ILk_DSBBhLtGNYGJnwgyQh2sTx-XoK8E2EL8082OPoE"
+    },
+    {
+      "index": 9,
+      "name": "Nguyễn Tuấn Tú",
+      "spreadsheet_id": "1pKjB2C8UKmGg_mafsokAHH2v2yhVf7noCFSkOW9plHg"
+    },
+    {
+      "index": 10,
+      "name": "Nguyễn Thị Ngọc Hiền",
+      "spreadsheet_id": "10yIdKhcE8AFXXjfJTXJAB3EcIIBla_s1uF5SGnw6myg"
+    },
+    {
+      "index": 11,
+      "name": "Nguyễn Ngọc Minh Phúc",
+      "spreadsheet_id": "15y_vXN8RI0MjHEtMLy1tBUZ5zB40cDNfA6XC5MVYQiw"
+    },
+    {
+      "index": 12,
+      "name": "Hoàng Ngọc Diệp",
+      "spreadsheet_id": "14RACfhgEZ0qLyW323iyY607Ug_HeQx_czlNffqpIAHM"
+    },
+    {
+      "index": 13,
+      "name": "Phạm Khánh Huyền",
+      "spreadsheet_id": "1V99VodPDx1cJA3AFY2JUTxgVkBUkA_K7gLSV_NwhQhk"
+    },
+    {
+      "index": 14,
+      "name": "Hoàng Hà Vy",
+      "spreadsheet_id": "1NFHJwFVckGvrp0ONxIMCbR7D1c9oGzZfpajCGUAy1OQ"
+    },
+    {
+      "index": 15,
+      "name": "Vũ Minh Châu",
+      "spreadsheet_id": "1RCATmqxLScR-JQKDg2qEIJp1rcUi1hLmtbg9kCoU2ys"
+    },
+    {
+      "index": 16,
+      "name": "Vũ Hoàng Ngọc Anh",
+      "spreadsheet_id": "11cgPYvo-tDpX7xD9y2tIf1bRaPSf8C-ULHY5aP6_6qc"
+    },
+    {
+      "index": 17,
+      "name": "Phạm Khánh Ngọc",
+      "spreadsheet_id": "1Z3UsKMORTysQjrY_xpTfzx5T9TekvbzmsXSzFxgdSGI"
+    },
+    {
+      "index": 18,
+      "name": "Dương Diệu Linh",
+      "spreadsheet_id": "1IBSE8YpkmE51ejgXeQFnq74mFs6psq5Iq1x39zny4yY"
+    },
+    {
+      "index": 19,
+      "name": "Bùi Duy Bách",
+      "spreadsheet_id": "1wXuko0f5PhLt2tOGNudhNX9f83J6n8vcjY798qW6k44"
+    },
+    {
+      "index": 20,
+      "name": "Vũ Mai Phương",
+      "spreadsheet_id": "1a0ph1NyV4IAKEaX_r8UlxyuP6v_iWX0jgPWPwZCltbk"
+    },
+    {
+      "index": 21,
+      "name": "Phạm Nguyễn Minh Ngọc",
+      "spreadsheet_id": "1fQ7HlouRRdDE9USZH4K_RL91XdLEx0nI43D8MLOrfvA"
+    },
+    {
+      "index": 22,
+      "name": "Lê Quý Nghị",
+      "spreadsheet_id": "1I-CKUiexV0SoEE-zutRawPGY52O2IUaZQQJ02VDLMXA"
+    },
+    {
+      "index": 23,
+      "name": "Đỗ Đức Trọng",
+      "spreadsheet_id": "1jpH3Zp6rI_fD4ge74Er1kFwn1rJ7Iz_GX7i3ytPz6aw"
+    },
+    {
+      "index": 24,
+      "name": "Vũ Hồng Ngọc",
+      "spreadsheet_id": "1xYYpGto6ffgd9Y6-zYkeGpHkiVIuFThkZn4UNpjvemE"
+    },
+    {
+      "index": 25,
+      "name": "Dương Đỗ Anh Quân",
+      "spreadsheet_id": "1WgZY7zyrWFALavYFcMT1Fis9Jcn-SHNkEFsLplCkvNg"
+    },
+    {
+      "index": 26,
+      "name": "Thoòng Thúy Hường",
+      "spreadsheet_id": "1SuWYRN6y6CWr2ovTcUkQkhxQwAtL1T9RnRZLgufqjNY"
+    },
+    {
+      "index": 27,
+      "name": "Bùi Trần Tâm An",
+      "spreadsheet_id": "17Q7yVYtxtanlp2xJqvM5tdBYuc6QtB6fkYi28Gt2S5k"
+    },
+    {
+      "index": 28,
+      "name": "Trần Hà Phương",
+      "spreadsheet_id": "1a8-TyykHSZsgWcFC2DFEdvR8qGzqQeRtZCBMNkZKy4s"
+    },
+    {
+      "index": 29,
+      "name": "Nguyễn Hà Nguyệt Ánh",
+      "spreadsheet_id": "1JUzx-0kPHcu-Q-mCS_DCSvsGaU9TDPOqRdQWjZQYP1A"
+    },
+    {
+      "index": 30,
+      "name": "Nguyễn Hà Diệp Anh",
+      "spreadsheet_id": "1SyvunrcnSy2yXddiJhj1oRIpzECY3jJX8QkZdGkO7VA"
+    },
+    {
+      "index": 31,
+      "name": "Hoàng Vũ Hà Anh",
+      "spreadsheet_id": "1rUK3uxXibfJkYQVNKDnn2ii62Dpqep5mTbbXbqCX5ww"
+    },
+    {
+      "index": 32,
+      "name": "Trần Vũ Bảo Trân",
+      "spreadsheet_id": "1wZfbWw6QSZwaylBsUy2LIZMZErAKKeqbSGq9456DdRs"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & credentials
+.env
+service_account.json
+*.credentials.json
+
+# Local / personal config
+GEMINI.md
+.DS_Store
+
+# Generated output
+tool_phieu_diem_ielts/output/

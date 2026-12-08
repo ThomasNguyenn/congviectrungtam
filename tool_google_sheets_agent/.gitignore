@@ -1,0 +1,6 @@
+service_account.json
+*.credentials.json
+.venv/
+__pycache__/
+*.pyc
+.env
